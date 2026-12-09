@@ -13,6 +13,8 @@ author_profile: false
 
 News
 ======
+- 09/12/2026: PlaceMoE for load-balanced distributed MoE training has been accepted by *INFOCOM 2027*.
+- 02/12/2026: ThunderFlow for efficient low-bit diffusion RL has been accepted by *AAAI 2027*.
 - 25/09/2026: Three papers have been accepted by *NeurIPS 2026*.
 - 10/09/2026: Our paper "Accelerating Irregular Matrix Multiplications on ARM Architectures with Reinforcement Learning" has been accepted by *SIGMETRICS 2027*.
 - 07/06/2026: Our paper "Efficient Mixture-of-Experts Training with Pipelining Optimization" has been accepted by *IEEE Transactions on Computers (TC)*.
