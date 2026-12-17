@@ -14,7 +14,7 @@ author_profile: false
 Publications ([Google Scholar](https://scholar.google.com/citations?user=Wr4B6fQAAAAJ&hl=en))
 ======
 ## 2027
-- Sijie Wang, Zhiqiang Tan, Xinrui Yang, **Shaohuai Shi, "LeanGRPO: Eliminating Redundant Recomputation in Diffusion RL," *the Fifteenth International Conference on Learning Representations (ICLR 2027)*, California, USA, April 26-30, 2027.
+- Sijie Wang, Zhiqiang Tan, Xinrui Yang, **Shaohuai Shi**, "LeanGRPO: Eliminating Redundant Recomputation in Diffusion RL," *the Fifteenth International Conference on Learning Representations (ICLR 2027)*, California, USA, April 26-30, 2027.
 - Zichen TANG, Zhenheng Tang, Yifan Hou, Peijie Dong, Xiang Liu, **Shaohuai Shi**, Xiaowen Chu, Bo Li, "Enhancing Knowledge Injection with Surrounding Backgrounds in Continual Training LLMs," *the Fifteenth International Conference on Learning Representations (ICLR 2027)*, California, USA, April 26-30, 2027.
 - Longteng Zhang, Qiang Wang, **Shaohuai Shi**, Xiaowen Chu, "Think or Call? Counterfactual Necessity Optimization for Software Agents," *the Fifteenth International Conference on Learning Representations (ICLR 2027)*, California, USA, April 26-30, 2027.
 - Zhiqiang Tan, Maoxin Wang, Wenxiang Lin, Sijie Wang, Qiang Wang, **Shaohuai Shi**, Bo Li, "PlaceMoE: Accelerating MoE Training through Expert Placement and Replica Coordination," *IEEE International Conference on Computer Communications (INFOCOM) 2027*, Honolulu, HI, USA, May 24–27, 2027.
