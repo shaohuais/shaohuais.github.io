@@ -13,6 +13,7 @@ author_profile: false
 
 News
 ======
+- 17/12/2026: Three papers have been accepted by *ICLR 2026*.
 - 09/12/2026: PlaceMoE for load-balanced distributed MoE training has been accepted by *INFOCOM 2027*.
 - 02/12/2026: ThunderFlow for efficient low-bit diffusion RL has been accepted by *AAAI 2027*.
 - 25/09/2026: Three papers have been accepted by *NeurIPS 2026*.
